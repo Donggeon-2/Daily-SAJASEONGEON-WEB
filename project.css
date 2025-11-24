@@ -1,0 +1,56 @@
+body {
+    margin : 0;
+    display : flex;
+    flex-direction : column;
+    height : 100vh;
+    font-family : 'Poor Story', cursive;
+    font-weight : 400;
+}
+
+.title {
+    background-color: #FFFFE0;
+    color : #98FB98;
+    font-weight : bold;
+    font-size : 32px;
+    text-align : center;
+    margin : 15px 15px;
+    padding : 30px;
+    border-radius : 15px 15px;
+    border : 1px solid #F5DEB3;
+}
+
+.main {
+    display : flex;
+    flex-grow : 1;
+    justify-content : center;
+    align-items : center;
+    flex-direction : column;
+}
+
+.main button{
+    width : 150px;
+    height : 42px;
+    background-color : #6495ED;
+    border : 1px solid #87CEEB;
+    color : wheat;
+    border-radius : 10px;
+    margin-top : 30px;
+}
+
+#letter {
+    display : none;
+    text-align : center;
+    font-size : 28px;
+    line-height : 125%
+}
+
+.footer {
+    background-color : #E6E6FA;
+    padding : 20px;
+    margin : 10px;
+    border : 1px solid #C8A2C8;
+    border-radius: 10px;
+    color : #9966CC;
+    text-align: center;
+}
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="KR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily 사자성어</title>
+    <link rel="stylesheet" href="./project.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poor+Story&display=swap" rel="stylesheet">
+
+    <script>
+        function randomLetter() {
+            const randomLetters = [
+                "고진감래(苦盡甘來)\n쓴 것이 다하면 단 것이 온다.\n",
+                "우공이산(愚公移山)\n끊임없는 노력은 결국 큰 산도 옮긴다.\n",
+                "자강불식(自强不息)\n스스로를 강하게 하고 멈추지 않는 것이 성장이다.\n",
+                "수어지교(水魚之交)\n물과 물고기처럼 떨어질 수 없는 참된 관계.\n",
+                "각자도생(各自圖生)\n스스로 길을 찾는 자만이 살아남는다.\n",
+                "명경지수(明鏡止水)\n마음이 맑고 고요해야 올바른 길이 보인다.\n",
+                "일취월장(日就月將)\n매일 나아가고 매달 성장하라.\n",
+                "백절불굴(百折不屈)\n백 번 꺾여도 굽히지 않는 마음.\n",
+                "행복무언(行福無言)\n선한 행동은 굳이 말하지 않아도 드러난다.\n",
+                "대기만성(大器晩成)\n큰 그릇은 늦게 완성된다.\n",
+                "천인감응(天人感應)\n성실한 마음은 결국 하늘을 움직인다.\n",
+                "적토성산(積土成山)\n흙 한 줌이 쌓여 큰 산을 이룬다.\n",
+                "심기일전(心機一轉)\n마음을 새롭게 가지면 모든 것이 새로워진다.\n",
+                "발분망식(發憤忘食)\n분발하면 먹는 것도 잊을 만큼 몰입하게 된다.\n",
+                "청출어람(靑出於藍)\n스승보다 나은 제자가 나올 수 있다.\n",
+                "수신제가(修身齊家)\n자신을 닦아야 세상을 제대로 살 수 있다.\n",
+                "군자불기(君子不器)\n군자는 한 가지에 머물지 않고 넓게 성장한다.\n",
+                "이심전심(以心傳心)\n마음으로 전하는 말 없는 이해.\n",
+                "금상첨화(金上添花)\n잘하고 있을 때 더 나아가 아름다움을 더하라.\n",
+                "불광불급(不狂不及)\n미치지 않으면 도달할 수 없다.\n"
+    ];
+    const randomNum = Math.floor(Math.random() * 20);
+    document.getElementById("letter").style.display = "block";
+    document.getElementById("letter").innerText = randomLetters[randomNum];
+}
+    </script>
+</head>
+<body>
+    <div class="title">
+        Daily 사자성어
+    </div>
+
+    <main class="main">
+        <div>사자성어</div>
+
+        <div id="letter" style="white-space : pre-line; display:none; margin-top:15px;"></div>
+        <button class="btn-show" onclick="randomLetter()">
+            생성하기
+        </button>
+    </main>
+
+    <footer class="footer">
+        <div>제작자 : 이동건</div>
+    </footer>
+    
+</body>
+</html>
